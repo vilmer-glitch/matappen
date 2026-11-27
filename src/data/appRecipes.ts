@@ -148,8 +148,9 @@ export const APP_RECIPES: AppRecipe[] = [
 2. Fräs lök, vitlök, ingefära, salladslök, vattenkastanjer och paprika några minuter.
 3. Lägg tillbaka kycklingen och häll i fond, kokosmjölk och sweet chilisås.
 4. Låt sjuda ca 20 minuter, tills kycklingen är genomkokt.
-5. Smaka av med salt, peppar, limesaft och mer fond om det behövs.`,
-    note: 'Servera med nykokt ris.',
+5. Smaka av med salt, peppar, limesaft och mer fond om det behövs.
+6. Servera med nykokt ris.`,
+    note: 'Mängden ris är uppskattad, eftersom källan inte anger någon.',
     ingredients: [
       { name: 'Kycklinglårfilé', aliases: ['Kyckling'], group: 'fridge', unit: 'g', quantity: 500, recipeUnit: 'g' },
       { name: 'Rapsolja', aliases: ['Olivolja'], group: 'staple', quantity: 2, recipeUnit: 'tbsp' },
@@ -165,6 +166,7 @@ export const APP_RECIPES: AppRecipe[] = [
       { name: 'Lime', group: 'fridge', unit: 'pcs', quantity: 1, recipeUnit: 'pcs' },
       salt,
       pepper(),
+      { name: 'Ris', aliases: ['Jasminris'], group: 'pantry', unit: 'g', quantity: 300, recipeUnit: 'g' },
     ],
   },
   {
@@ -178,8 +180,9 @@ export const APP_RECIPES: AppRecipe[] = [
 3. Bryn kotletterna i smöret på hög värme och lägg dem i en ugnsform.
 4. Stek champinjonerna i samma panna. Strö över mjölet och häll i grädde, soja och sambal oelek. Låt koka 2 minuter.
 5. Häll såsen över kotletterna och låt stå i ugnen ca 30 minuter, tills köttet är 70° i mitten.
-6. Strö hackad persilja över och servera.`,
-    note: 'Servera med ris och en sallad på babyspenat, paprika och tomat.',
+6. Skölj spenaten, strimla paprikan och dela tomaterna. Blanda till en sallad.
+7. Strö hackad persilja över kotletterna och servera med riset och salladen.`,
+    note: '3,5 dl ris är omräknat till ca 300 g, eftersom ris räknas i gram i lagret.',
     ingredients: [
       { name: 'Fläskkotletter', group: 'fridge', unit: 'pcs', quantity: 4, recipeUnit: 'pcs' },
       { name: 'Salt', group: 'staple', quantity: 0.5, recipeUnit: 'tsp' },
@@ -191,6 +194,10 @@ export const APP_RECIPES: AppRecipe[] = [
       soy(2),
       { name: 'Sambal oelek', group: 'pantry', unit: 'ml', quantity: 2, recipeUnit: 'tsp' },
       { name: 'Persilja', group: 'fridge', unit: 'pcs', quantity: 1, recipeUnit: 'pcs' },
+      { name: 'Ris', group: 'pantry', unit: 'g', quantity: 300, recipeUnit: 'g' },
+      { name: 'Babyspenat', group: 'fridge', unit: 'g', quantity: 70, recipeUnit: 'g' },
+      { name: 'Paprika', aliases: ['Röd paprika'], group: 'fridge', unit: 'pcs', quantity: 1, recipeUnit: 'pcs' },
+      { name: 'Tomater', group: 'fridge', unit: 'g', quantity: 250, recipeUnit: 'g' },
     ],
   },
   {
