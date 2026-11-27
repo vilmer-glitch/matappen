@@ -4,7 +4,8 @@ import type { ItemsStore } from '../hooks/useItems'
 import type { PlannedMealsStore } from '../hooks/usePlannedMeals'
 import type { ShoppingListStore } from '../hooks/useShoppingList'
 import { statusFor } from '../lib/constants'
-import { itemStep } from '../lib/search'
+import { catalogEntryFor, itemStep } from '../lib/search'
+import { packSizeFor } from '../data/catalog'
 import { shoppingNeeds } from '../lib/shopping'
 import type { Item, Recipe, ShoppingRow } from '../types'
 import { AmountStepper } from './AmountStepper'
@@ -61,10 +62,13 @@ export function ShoppingList({ recipes, store, planned, list, showUndo, onReques
     .filter((item) => !item.is_staple && item.quantity === 0 && !lines.some((l) => l.item.id === item.id))
     .sort((a, b) => a.name.localeCompare(b.name, 'sv'))
 
+  // Starts at one usual pack (1,5 l mjölk, 5 dl grädde …) when the app knows the item.
+  // Setting the amount also brings back an automatic line that was removed by hand.
   function addManual(item: Item) {
     if (lines.some((l) => l.item.id === item.id)) return
-    // quantity null also brings back an automatic line that was removed by hand
-    list.saveRow(item.id, { is_manual: true, checked: false, quantity: null })
+    const entry = catalogEntryFor(item.name)
+    const pack = entry && entry.unit === item.unit ? (packSizeFor(entry.name) ?? null) : null
+    list.saveRow(item.id, { is_manual: true, checked: false, quantity: pack })
     showUndo(`${item.name} lades på listan`, () => list.removeRows([item.id]))
   }
 

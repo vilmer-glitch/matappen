@@ -310,3 +310,48 @@ export function pieceName(catalogName: string | undefined) {
 export function hintFor(catalogName: string | undefined) {
   return catalogName ? HINTS[catalogName] : undefined
 }
+
+// How much you usually buy of an item (one ordinary pack), in the item's own unit.
+// Used as the starting amount when you put something on the shopping list yourself.
+const PACK_SIZES: Record<string, number> = {
+  // Dairy and eggs
+  Mjölk: 1.5, Filmjölk: 1, Yoghurt: 1000, Vispgrädde: 5, Matlagningsgrädde: 5, 'Crème fraiche': 2,
+  Gräddfil: 3, 'Syrad grädde': 3, Kvarg: 500, Keso: 250, Ägg: 12, Hårdost: 1100, 'Riven ost': 150,
+  Parmesan: 150, Mozzarella: 125, Fetaost: 150, Halloumi: 200, Färskost: 200, Mascarpone: 250,
+  Havredryck: 1, Apelsinjuice: 1,
+  // Meat, chicken and fish
+  Köttfärs: 500, Blandfärs: 500, Fläskfärs: 500, Kycklingfärs: 500, Kycklingfilé: 1000, Kycklinglårfilé: 1000,
+  'Hel kyckling': 1, Bacon: 140, Falukorv: 800, Prinskorv: 300, Grillkorv: 600, Salsiccia: 300, Skinka: 120,
+  Fläskfilé: 500, Fläskytterfilé: 1, Fläskkotletter: 4, Sidfläsk: 300, Grytbitar: 500, Entrecôte: 400,
+  Lammfärs: 500, Laxfilé: 500, Torskfilé: 400, Räkor: 500, Fiskpinnar: 450, Kycklingpålägg: 120,
+  // Frozen
+  'Frysta ärter': 500, 'Frysta grönsaker': 750, 'Fryst spenat': 450, 'Frysta bär': 500, 'Pommes frites': 750, Glass: 1,
+  // Vegetables, fruit and herbs
+  Tomater: 500, Gurka: 1, Paprika: 1, Sallad: 1, Babyspenat: 65, Ruccola: 65, Morötter: 1000, Broccoli: 400,
+  Blomkål: 1, Zucchini: 1, Aubergine: 1, Champinjoner: 250, Purjolök: 1, Salladslök: 6, Selleri: 1, Fänkål: 1,
+  Sockerärtor: 150, 'Haricots verts': 200, Majskolv: 2, Citron: 1, Lime: 1, Ingefära: 100, 'Färsk chili': 3,
+  Persilja: 1, Dill: 1, 'Färsk basilika': 1, Koriander: 1, Gräslök: 1, Lingonsylt: 4, Druvor: 500,
+  Jordgubbar: 500, Blåbär: 250, Pesto: 190, Hummus: 200, Tortellini: 250,
+  Potatis: 2000, Sötpotatis: 1000, 'Gul lök': 8, Rödlök: 4, Schalottenlök: 6, Vitlök: 10, Avokado: 2,
+  Bananer: 6, Äpplen: 6, Apelsiner: 4, Päron: 4, Mango: 1,
+  // Pasta, rice and grains
+  Pasta: 500, Spagetti: 500, Makaroner: 1000, Lasagneplattor: 500, Ris: 500, Risottoris: 500, Bulgur: 500,
+  Couscous: 500, Quinoa: 500, Matvete: 500, Nudlar: 250, Gnocchi: 500, Havregryn: 1500, Müsli: 750, Cornflakes: 500,
+  // Bread
+  Bröd: 1, Knäckebröd: 500, Tortillabröd: 8, Hamburgerbröd: 4, Baguette: 1, Pitabröd: 6, Ströbröd: 200,
+  // Cans and jars
+  'Krossade tomater': 400, 'Passerade tomater': 500, Tomatpuré: 200, Kokosmjölk: 400, Kidneybönor: 400,
+  'Vita bönor': 400, 'Svarta bönor': 400, Kikärtor: 400, 'Röda linser': 500, Majs: 300, Tonfisk: 1,
+  Oliver: 200, Vattenkastanjer: 2, 'Soltorkade tomater': 280, 'Inlagd gurka': 400,
+  // Sauces and condiments
+  Soja: 250, Ketchup: 500, Chilisås: 300, Senap: 500, Dijonsenap: 200, Majonnäs: 300, 'Sweet chilisås': 300,
+  'Sambal oelek': 200, Sriracha: 435, Fisksås: 200, Ostronsås: 250, Tacosås: 230, 'Röd currypasta': 100,
+  Kycklingfond: 180, Kalvfond: 180, Grönsaksfond: 180, 'Vitt vin': 750, Balsamvinäger: 500, Risvinäger: 250,
+  Sesamolja: 250, Honung: 350, Sirap: 1000, Sylt: 400, Jordnötssmör: 350, Nötter: 200,
+  // Baking and breakfast
+  Jäst: 1, Kakao: 250, Choklad: 100, Kaffe: 450, Te: 20, Russin: 250,
+}
+
+export function packSizeFor(catalogName: string | undefined) {
+  return catalogName ? PACK_SIZES[catalogName] : undefined
+}
