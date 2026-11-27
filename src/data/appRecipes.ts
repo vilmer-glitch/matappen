@@ -348,7 +348,7 @@ export const APP_RECIPES: AppRecipe[] = [
 5. Rör ut 1 msk majsstärkelse i 0,5 dl vatten och rör ner lite i taget tills såsen tjocknar. Allt behövs kanske inte.
 6. Smaka av med salt, vinäger och socker.
 7. Lägg tillbaka kycklingen och vänd runt så att alla bitar täcks av såsen.`,
-    note: 'Servera med jasminris och toppa med strimlad salladslök och sesamfrön.',
+    note: 'Toppa med strimlad salladslök och sesamfrön och servera med riset. Mängden ris är uppskattad (källan säger "4 portioner").',
     ingredients: [
       { name: 'Kycklinglårfilé', aliases: ['Kyckling'], group: 'fridge', unit: 'g', quantity: 600, recipeUnit: 'g' },
       { name: 'Soja', aliases: ['Japansk soja'], group: 'pantry', unit: 'ml', quantity: 2, recipeUnit: 'tsp' },
@@ -364,6 +364,9 @@ export const APP_RECIPES: AppRecipe[] = [
       { name: 'Ostronsås', group: 'pantry', unit: 'ml', quantity: 2, recipeUnit: 'tbsp' },
       { name: 'Strösocker', group: 'staple', quantity: 1, recipeUnit: 'tbsp' },
       stock(0.5, 'pcs'),
+      { name: 'Ris', aliases: ['Jasminris'], group: 'pantry', unit: 'g', quantity: 300, recipeUnit: 'g' },
+      { name: 'Salladslök', group: 'fridge', unit: 'pcs', quantity: 2, recipeUnit: 'pcs' },
+      { name: 'Sesamfrön', group: 'staple', quantity: null, recipeUnit: null },
     ],
   },
 ]
