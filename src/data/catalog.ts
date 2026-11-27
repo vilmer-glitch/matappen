@@ -49,6 +49,7 @@ const FRIDGE: Row[] = [
   ['Färskost', 'g', '', 'Philadelphia', 'Cream cheese'],
   ['Mascarpone', 'g', ''],
   ['Havredryck', 'l', '', 'Havremjölk', 'Oatly'],
+  ['Apelsinjuice', 'l', '', 'Juice', 'Apelsinjos'],
   // Meat, chicken and fish
   ['Köttfärs', 'g', '*', 'Nötfärs', 'Färs'],
   ['Blandfärs', 'g', ''],
@@ -193,6 +194,7 @@ const PANTRY: Row[] = [
   ['Grönsaksfond', 'ml', ''],
   ['Vitt vin', 'ml', '', 'Vin', 'Matlagningsvin'],
   ['Balsamvinäger', 'ml', '', 'Balsamico'],
+  ['Risvinäger', 'ml', '', 'Rice vinegar'],
   ['Sesamolja', 'ml', ''],
   ['Honung', 'ml', ''],
   ['Sirap', 'ml', '', 'Ljus sirap', 'Mörk sirap'],

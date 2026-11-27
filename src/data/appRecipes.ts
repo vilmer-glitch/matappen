@@ -335,4 +335,35 @@ export const APP_RECIPES: AppRecipe[] = [
       { name: 'Chiliflakes', group: 'staple', quantity: null, recipeUnit: null },
     ],
   },
+  {
+    key: 'orange-chicken',
+    name: 'Orange chicken',
+    servings: 4,
+    time: '45 min',
+    source: { name: 'Köket', url: 'https://www.koket.se/orange-chicken' },
+    instructions: `1. Blanda kycklingbitarna med soja, en riven vitlöksklyfta, sesamolja och vitpeppar. Vänd dem sedan i 1,5 dl majsstärkelse så att alla bitar blir täckta.
+2. Stek kycklingen i ca 1 cm olja i en wok eller panna, i tre omgångar, tills den är gyllene och krispig. Låt rinna av på hushållspapper.
+3. Häll av det mesta av oljan. Fräs resten av vitlöken, ingefäran och chiliflakesen kort.
+4. Häll i apelsinjuice, risvinäger, ostronsås, socker och den smulade buljongtärningen. Koka upp.
+5. Rör ut 1 msk majsstärkelse i 0,5 dl vatten och rör ner lite i taget tills såsen tjocknar. Allt behövs kanske inte.
+6. Smaka av med salt, vinäger och socker.
+7. Lägg tillbaka kycklingen och vänd runt så att alla bitar täcks av såsen.`,
+    note: 'Servera med jasminris och toppa med strimlad salladslök och sesamfrön.',
+    ingredients: [
+      { name: 'Kycklinglårfilé', aliases: ['Kyckling'], group: 'fridge', unit: 'g', quantity: 600, recipeUnit: 'g' },
+      { name: 'Soja', aliases: ['Japansk soja'], group: 'pantry', unit: 'ml', quantity: 2, recipeUnit: 'tsp' },
+      garlic(4),
+      { name: 'Sesamolja', group: 'pantry', unit: 'ml', quantity: 1, recipeUnit: 'tsp' },
+      { name: 'Vitpeppar', group: 'staple', quantity: null, recipeUnit: null },
+      { name: 'Majsstärkelse', group: 'staple', quantity: 1.5, recipeUnit: 'dl' },
+      { name: 'Rapsolja', group: 'staple', quantity: null, recipeUnit: null },
+      { name: 'Ingefära', group: 'fridge', unit: 'g', quantity: 5, recipeUnit: 'g' },
+      { name: 'Chiliflakes', group: 'staple', quantity: 1, recipeUnit: 'pinch' },
+      { name: 'Apelsinjuice', group: 'fridge', unit: 'l', quantity: 2, recipeUnit: 'dl' },
+      { name: 'Risvinäger', group: 'pantry', unit: 'ml', quantity: 2, recipeUnit: 'tbsp' },
+      { name: 'Ostronsås', group: 'pantry', unit: 'ml', quantity: 2, recipeUnit: 'tbsp' },
+      { name: 'Strösocker', group: 'staple', quantity: 1, recipeUnit: 'tbsp' },
+      stock(0.5, 'pcs'),
+    ],
+  },
 ]
